@@ -1,0 +1,9 @@
+.env
+log
+log file
+.log
+.log file
+/log
+/log file
+*log
+*log file
